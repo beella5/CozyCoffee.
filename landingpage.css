@@ -144,7 +144,7 @@ body {
 }
 .hero-image:hover {
     transform: translateY(-30px) !important;
-    outline: 3px solid red;
+    box-shadow:  0 25px 55px rgba(37, 35, 31, 0.2);;
 }
 /* FEATURED */
 .section-subtitle {
