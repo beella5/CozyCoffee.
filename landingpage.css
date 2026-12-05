@@ -657,6 +657,7 @@ html {
 
 @media (max-width: 800px) {
     .navbar {
+        postion: relative;
         flex-wrap: nowrap;
         gap: 10px;
     }
