@@ -46,23 +46,25 @@ const navLinks = document.querySelector(".nav-links");
 if (menuButton && navLinks) {
 
     // Open and close the navigation menu
-    menuButton.addEventListener("click", () => {
+ menuButton.addEventListener("click", () => {
 
-        navLinks.classList.toggle("active");
+    navLinks.classList.toggle("active");
+    menuButton.classList.toggle("active");
 
-        // Update accessibility information
-        const isOpen = navLinks.classList.contains("active");
-        menuButton.setAttribute("aria-expanded", isOpen);
+    // Update accessibility information
+    const isOpen = navLinks.classList.contains("active");
+    menuButton.setAttribute("aria-expanded", isOpen);
 
-    });
+});
 
     // Close the menu when a navigation link is clicked
     navLinks.querySelectorAll("a").forEach((link) => {
 
-        link.addEventListener("click", () => {
-            navLinks.classList.remove("active");
-            menuButton.setAttribute("aria-expanded", "false");
-        });
+       link.addEventListener("click", () => {
+    navLinks.classList.remove("active");
+    menuButton.classList.remove("active");
+    menuButton.setAttribute("aria-expanded", "false");
+});
 
     });
 }
