@@ -297,7 +297,7 @@ body {
     display: inline-block;
     padding: 15px 34px;
     background-color: #25231F;
-    color: #F5F1E9;
+    color: #F5F1E9 !important;
     text-decoration: none;
     border: 1px solid #25231F;
     border-radius: 30px;
@@ -311,8 +311,8 @@ body {
 .contact-button:hover {
     background-color: #93603C;
     border-color: #93603C;
+    color: white !important;
     transform: translateY(-4px);
-    box-shadow: 0 10px 20px rgba(147, 96, 60, 0.2);
 }
 .contact-description {
     color: #6D675E;
