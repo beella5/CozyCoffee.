@@ -444,6 +444,7 @@ header {
     }
 
     .coffee-cards {
+        flex-direction: column;
         flex-wrap: wrap;
     }
 
