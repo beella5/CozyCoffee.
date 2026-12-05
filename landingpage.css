@@ -62,6 +62,10 @@ body {
     background-color: #93603C;
     transform: translateY(-3px);
 }
+header {
+    position: relative;
+    z-index: 1000;
+}
 .hero {
     display: flex;
     align-items: center;
